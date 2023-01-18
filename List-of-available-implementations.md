@@ -5,3 +5,4 @@ This page shows the implementation of RDF-Canon that the WG knows about. Eventua
 - [rdf-canonize](https://github.com/digitalbazaar/rdf-canonize): implementation in JavaScript. New BSD licensed.
 - [rdf-canonize-native](https://github.com/digitalbazaar/rdf-canonize-native): implementation in C++ requiring a Node.js wrapper. New BSD licensed.
 - [pyld](https://github.com/digitalbazaar/pyld): implementation in Python. New BSD licensed.
+- [rdf-urdna](https://github.com/setl/rdf-urdna): implementation in Java. Apache 2 licensed.
