@@ -9,3 +9,4 @@ This page shows the implementation of RDF-Canon that the WG knows about. Eventua
 - [json-gold](https://github.com/piprate/json-gold): implementation in Go. Apache 2 licensed.
 - [jsonld-normalization-dotnet](https://github.com/blockchain-certificates/jsonld-normalization-dotnet): implementation in C#/.NET. MIT Licensed.
 - [ssi-json-ld](https://github.com/spruceid/ssi): implementation in Rust. Apache 2 licensed.
+- [rdf-canon-rust](https://github.com/yamdan/rdf-canon-rust/): implementation in Rust. MIT licensed.
