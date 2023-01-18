@@ -7,3 +7,4 @@ This page shows the implementation of RDF-Canon that the WG knows about. Eventua
 - [pyld](https://github.com/digitalbazaar/pyld): implementation in Python. New BSD licensed.
 - [rdf-urdna](https://github.com/setl/rdf-urdna): implementation in Java. Apache 2 licensed.
 - [json-gold](https://github.com/piprate/json-gold): implementation in Go. Apache 2 licensed.
+- [jsonld-normalization-dotnet](https://github.com/blockchain-certificates/jsonld-normalization-dotnet): implementation in C#/.NET. MIT Licensed.
